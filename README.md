@@ -92,8 +92,9 @@ MealDB is a modern recipe management platform that allows users to create, share
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/mealdb.git
-   cd mealdb
+   git clone https://github.com/ShettyBro/MealDB.git
+   cd MealDB
+
    ```
 
 2. **Install dependencies**

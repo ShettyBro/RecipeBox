@@ -272,14 +272,10 @@ The `netlify.toml` file configures serverless functions and routing:
 
 ---
 
-## 🙌 Future Enhancements
+## 🏁 Project Status
 
-- 🔍 **Advanced Search** - Filter recipes by ingredients, cuisine, and dietary preferences
-- ⭐ **Rating System** - Allow users to rate recipes with star ratings
-- 💬 **Comments** - Enable community discussions on recipes
-- 👨‍💼 **Admin Panel** - Moderation tools for managing users and content
-- 📧 **Email Notifications** - Recipe recommendations and activity updates
-- 🌐 **Social Sharing** - Share recipes directly to social media platforms
+This project is now **complete** and no further development is planned.  
+MealDB was built as a learning project to practice CRUD operations, Netlify Functions, Azure SQL, Azure Blob Storage, and JWT authentication.
 
 ---
 
